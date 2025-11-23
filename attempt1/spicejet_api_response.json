@@ -1,0 +1,679 @@
+{
+  "data": {
+    "trips": [
+      {
+        "origin": "BOM",
+        "destination": "BLR",
+        "journeysAvailable": [
+          {
+            "flightType": 1,
+            "stops": 0,
+            "designator": {
+              "destination": "BLR",
+              "origin": "BOM",
+              "arrival": "2025-11-24T00:30:00",
+              "departure": "2025-11-23T22:30:00",
+              "originFullName": "Mumbai",
+              "destinationFullName": "Bengaluru"
+            },
+            "fares": {
+              "MH5SfiB_U0d_UlNBVn41NTExfn4wfjIxN35_WCEwOjE0ODUwNDoxMDA0OjgwNDoyMzY0OjIwNzU6NzUy": {
+                "fareAvailabilityKey": "MH5SfiB_U0d_UlNBVn41NTExfn4wfjIxN35_WCEwOjE0ODUwNDoxMDA0OjgwNDoyMzY0OjIwNzU6NzUy",
+                "fareCode": "RSAV",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "R"
+              },
+              "MH5SfiB_U0d_UlNNWH41NTE3fn4wfjIzOX5_WCEwOjE2MTAwNDoxMDA0OjgwNDoyMzY0OjIwNzU6ODE2": {
+                "fareAvailabilityKey": "MH5SfiB_U0d_UlNNWH41NTE3fn4wfjIzOX5_WCEwOjE2MTAwNDoxMDA0OjgwNDoyMzY0OjIwNzU6ODE2",
+                "fareCode": "RSMX",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "R"
+              },
+              "MH5SfiB_U0d_Uk1YQ341NTE3fn4wfjI0OH5_WCEwOjIwMDQ2NDoxMDA0OjgwNDoyMzY0OjIwNzU6MTAxMg--": {
+                "fareAvailabilityKey": "MH5SfiB_U0d_Uk1YQ341NTE3fn4wfjI0OH5_WCEwOjIwMDQ2NDoxMDA0OjgwNDoyMzY0OjIwNzU6MTAxMg--",
+                "fareCode": "RMXC",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "R"
+              }
+            },
+            "journeyKey": "U0d_IDU1NX4gfn5CT01_MTEvMjMvMjAyNSAyMjozMH5CTFJ_MTEvMjQvMjAyNSAwMDozMH5_",
+            "segments": [
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "BLR",
+                  "origin": "BOM",
+                  "arrival": "2025-11-24T00:30:00",
+                  "departure": "2025-11-23T22:30:00",
+                  "originFullName": "Mumbai",
+                  "destinationFullName": "Bengaluru"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_IDU1NX4gfn5CT01_MTEvMjMvMjAyNSAyMjozMH5CTFJ_MTEvMjQvMjAyNSAwMDozMH5_",
+                "identifier": {
+                  "identifier": "555",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": false,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk1MzM4MDAwMDAwMDAwIVNHITU1NSEgIUJPTSFCTFIhMTA2MzkwODM5MA--",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": "2",
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-23T22:30:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-24T00:30:00",
+                      "tailNumber": "VTSYJ"
+                    },
+                    "designator": {
+                      "destination": "BLR",
+                      "origin": "BOM",
+                      "arrival": "2025-11-24T00:30:00",
+                      "departure": "2025-11-23T22:30:00",
+                      "originFullName": "Mumbai",
+                      "destinationFullName": "Bengaluru"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-23T17:00:00Z",
+                      "arrivalTimeUtc": "2025-11-23T19:00:00Z",
+                      "adjustedCapacity": 186,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 330,
+                      "backMoveDays": 0,
+                      "capacity": 186,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-1",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "73H",
+                      "equipmentTypeSuffix": "186",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 190,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-24T00:30:00",
+                      "departureTime": "2025-11-23T22:30:00",
+                      "prbcCode": "737186",
+                      "scheduleServiceType": "J",
+                      "sold": 176,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 9,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 1,
+                        "unitSold": 1
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 6,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 4,
+                        "unitSold": 4
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chIDU1NSEgITYzODk5NTMzODAwMDAwMDAwMCFCT00hQkxS",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "2h 0m",
+                    "arrivalTime": "00:30",
+                    "departureTime": "22:30",
+                    "arrivalDateDifference": 1,
+                    "carrierString": "SG 555",
+                    "departureDateString": "Sun, 23 Nov",
+                    "arrivalDateString": "Mon, 24 Nov"
+                  }
+                ],
+                "stopInfo": {},
+                "flightDuration": "2h 0m",
+                "arrivalTime": "00:30",
+                "arrivalDateDifference": 1,
+                "departureTime": "22:30",
+                "carrierString": "SG 555",
+                "departureDateString": "Sun, 23 Nov",
+                "arrivalDateString": "Mon, 24 Nov"
+              }
+            ],
+            "notForGeneralUser": false,
+            "carrierString": "SG 555",
+            "departureTime": "22:30",
+            "arrivalDateDifference": 1,
+            "arrivalTime": "00:30",
+            "flightDuration": "2h 0m",
+            "departureDateString": "Sun, 23 Nov",
+            "arrivalDateString": "Mon, 24 Nov",
+            "isInternational": false
+          }
+        ],
+        "destinationFullName": "Bengaluru",
+        "originFullName": "Mumbai",
+        "departureDateStringWithYear": "Sun, 23 Nov 2025"
+      }
+    ],
+    "faresAvailable": {
+      "MH5SfiB_U0d_UlNBVn41NTExfn4wfjIxN35_WCEwOjE0ODUwNDoxMDA0OjgwNDoyMzY0OjIwNzU6NzUy": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5SfiB_U0d_UlNBVn41NTExfn4wfjIxN35_WCEwOjE0ODUwNDoxMDA0OjgwNDoyMzY0OjIwNzU6NzUy",
+        "fareCode": "RSAV",
+        "isSumOfSector": false,
+        "classOfService": "R",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "R",
+        "fareSequence": 217,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5511",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 16225,
+            "revenueFare": 14850,
+            "publishedFare": 14850,
+            "loyaltyPoints": 0,
+            "discountedFare": 14850,
+            "serviceCharges": [
+              {
+                "amount": 14850,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 14850,
+                "ticketCode": null
+              },
+              {
+                "amount": 100,
+                "code": "RCS",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 100,
+                "ticketCode": "RCS"
+              },
+              {
+                "amount": 80,
+                "code": "TRF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 80,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 236,
+                "code": "ASF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 236,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 207,
+                "code": "UDF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 207,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 752,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 752,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5SfiB_U0d_UlNNRn41NTI3fn4wfjE5MH5_WCEwOjE1MzUwNDoxMDA0OjgwNDoyMzY0OjIwNzU6Nzc4": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5SfiB_U0d_UlNNRn41NTI3fn4wfjE5MH5_WCEwOjE1MzUwNDoxMDA0OjgwNDoyMzY0OjIwNzU6Nzc4",
+        "fareCode": "RSMF",
+        "isSumOfSector": false,
+        "classOfService": "R",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "R",
+        "fareSequence": 190,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "SF",
+        "ruleNumber": "5527",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 16751,
+            "revenueFare": 15350,
+            "publishedFare": 15350,
+            "loyaltyPoints": 0,
+            "discountedFare": 15350,
+            "serviceCharges": [
+              {
+                "amount": 15350,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 15350,
+                "ticketCode": null
+              },
+              {
+                "amount": 100,
+                "code": "RCS",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 100,
+                "ticketCode": "RCS"
+              },
+              {
+                "amount": 80,
+                "code": "TRF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 80,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 236,
+                "code": "ASF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 236,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 207,
+                "code": "UDF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 207,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 778,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 778,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5SfiB_U0d_UlNNWH41NTE3fn4wfjIzOX5_WCEwOjE2MTAwNDoxMDA0OjgwNDoyMzY0OjIwNzU6ODE2": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5SfiB_U0d_UlNNWH41NTE3fn4wfjIzOX5_WCEwOjE2MTAwNDoxMDA0OjgwNDoyMzY0OjIwNzU6ODE2",
+        "fareCode": "RSMX",
+        "isSumOfSector": false,
+        "classOfService": "R",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "R",
+        "fareSequence": 239,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "SC",
+        "ruleNumber": "5517",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 17539,
+            "revenueFare": 16100,
+            "publishedFare": 16100,
+            "loyaltyPoints": 0,
+            "discountedFare": 16100,
+            "serviceCharges": [
+              {
+                "amount": 16100,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 16100,
+                "ticketCode": null
+              },
+              {
+                "amount": 100,
+                "code": "RCS",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 100,
+                "ticketCode": "RCS"
+              },
+              {
+                "amount": 80,
+                "code": "TRF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 80,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 236,
+                "code": "ASF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 236,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 207,
+                "code": "UDF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 207,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 816,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 816,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5SfiB_U0d_Uk1YQ341NTE3fn4wfjI0OH5_WCEwOjIwMDQ2NDoxMDA0OjgwNDoyMzY0OjIwNzU6MTAxMg--": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5SfiB_U0d_Uk1YQ341NTE3fn4wfjI0OH5_WCEwOjIwMDQ2NDoxMDA0OjgwNDoyMzY0OjIwNzU6MTAxMg--",
+        "fareCode": "RMXC",
+        "isSumOfSector": false,
+        "classOfService": "R",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "R",
+        "fareSequence": 248,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "MC",
+        "ruleNumber": "5517",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 21681,
+            "revenueFare": 20046,
+            "publishedFare": 20046,
+            "loyaltyPoints": 0,
+            "discountedFare": 20046,
+            "serviceCharges": [
+              {
+                "amount": 20046,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 20046,
+                "ticketCode": null
+              },
+              {
+                "amount": 100,
+                "code": "RCS",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 100,
+                "ticketCode": "RCS"
+              },
+              {
+                "amount": 80,
+                "code": "TRF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 80,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 236,
+                "code": "ASF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 236,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 207,
+                "code": "UDF",
+                "detail": "BOM-BLR",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 207,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 1012,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1012,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      }
+    },
+    "currencyCode": "INR",
+    "includeTaxesAndFees": true,
+    "searchParams": {
+      "origin": {
+        "stationCode": "BOM",
+        "fullName": "Mumbai",
+        "locationDetails": {
+          "countryCode": "IN"
+        },
+        "currency": "INR",
+        "originCurrency": "INR"
+      },
+      "destination": {
+        "stationCode": "BLR",
+        "fullName": "Bengaluru",
+        "locationDetails": {
+          "countryCode": "IN"
+        },
+        "currency": "INR"
+      },
+      "onWardDate": "2025-11-23T00:00:00.000Z",
+      "returnDate": "",
+      "pax": {
+        "adult": 1,
+        "child": 0,
+        "infant": 0,
+        "srCitizen": 0
+      },
+      "tripType": "1",
+      "redirectTo": "/",
+      "isChanged": false,
+      "onWardDateObject": "2025-11-23T00:00:00.000Z",
+      "returnDateObject": "",
+      "onWardDateFormattedString": "23 Nov 2025",
+      "returnDateFormattedString": "",
+      "onWardDateFormattedStringDDMM": "23 Nov",
+      "returnDateFormattedStringDDMM": "",
+      "returnDateFormattedStringDDMMYYYY": "",
+      "timeZoneCodes": {
+        "BOM": 330,
+        "BLR": 330
+      }
+    },
+    "stationsFullName": {
+      "BLR": "Bengaluru",
+      "BOM": "Mumbai"
+    },
+    "stationCodeTimeZoneOffsets": {
+      "BOM": 330,
+      "BLR": 330
+    },
+    "airportNames": {
+      "BLR": "Kempegowda International Airport",
+      "BOM": "Chhatrapati Shivaji Maharaj International Airport"
+    }
+  }
+}

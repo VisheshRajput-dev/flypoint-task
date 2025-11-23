@@ -1,0 +1,2888 @@
+{
+  "data": {
+    "trips": [
+      {
+        "origin": "DEL",
+        "destination": null,
+        "journeysAvailable": [
+          {
+            "flightType": 1,
+            "stops": 0,
+            "designator": {
+              "destination": "DXB",
+              "origin": "DEL",
+              "arrival": "2025-11-24T10:10:00",
+              "departure": "2025-11-24T07:45:00",
+              "originFullName": "Delhi",
+              "destinationFullName": "Dubai"
+            },
+            "fares": {
+              "MH5BfiB_U0d_QVNBVn41MjExfn4wfjExNn5_WCEwOjE1NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo3ODg-": {
+                "fareAvailabilityKey": "MH5BfiB_U0d_QVNBVn41MjExfn4wfjExNn5_WCEwOjE1NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo3ODg-",
+                "fareCode": "ASAV",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "A"
+              },
+              "MH5BfiB_U0d_QVNNRn41MjI3fn4wfjExMH5_WCEwOjE2NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo4Mzg-": {
+                "fareAvailabilityKey": "MH5BfiB_U0d_QVNNRn41MjI3fn4wfjExMH5_WCEwOjE2NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo4Mzg-",
+                "fareCode": "ASMF",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "A"
+              },
+              "MH5BfiB_U0d_QVNNWH41MjE3fn4wfjEzOH5_WCEwOjE4NDUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5Mjg-": {
+                "fareAvailabilityKey": "MH5BfiB_U0d_QVNNWH41MjE3fn4wfjEzOH5_WCEwOjE4NDUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5Mjg-",
+                "fareCode": "ASMX",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "A"
+              },
+              "MH5BfiB_U0d_QU1YQ341MjE3fn4wfjExNH5_WCEwOjE5NzUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5OTQ-": {
+                "fareAvailabilityKey": "MH5BfiB_U0d_QU1YQ341MjE3fn4wfjExNH5_WCEwOjE5NzUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5OTQ-",
+                "fareCode": "AMXC",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "A"
+              }
+            },
+            "journeyKey": "U0d_ICAxMX4gfn5ERUx_MTEvMjQvMjAyNSAwNzo0NX5EWEJ_MTEvMjQvMjAyNSAxMDoxMH5_",
+            "segments": [
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "DXB",
+                  "origin": "DEL",
+                  "arrival": "2025-11-24T10:10:00",
+                  "departure": "2025-11-24T07:45:00",
+                  "originFullName": "Delhi",
+                  "destinationFullName": "Dubai"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_ICAxMX4gfn5ERUx_MTEvMjQvMjAyNSAwNzo0NX5EWEJ_MTEvMjQvMjAyNSAxMDoxMH5_",
+                "identifier": {
+                  "identifier": "11",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": true,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk1NjcxMDAwMDAwMDAwIVNHITExISAhREVMIURYQiE3NTU5MDEyNTI-",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-24T07:45:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-24T10:10:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "DXB",
+                      "origin": "DEL",
+                      "arrival": "2025-11-24T10:10:00",
+                      "departure": "2025-11-24T07:45:00",
+                      "originFullName": "Delhi",
+                      "destinationFullName": "Dubai"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-24T02:15:00Z",
+                      "arrivalTimeUtc": "2025-11-24T06:10:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 240,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-3",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "73H",
+                      "equipmentTypeSuffix": "F4A",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 189,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-24T10:10:00",
+                      "departureTime": "2025-11-24T07:45:00",
+                      "prbcCode": "737802I",
+                      "scheduleServiceType": "J",
+                      "sold": 183,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 10,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chICAxMSEgITYzODk5NTY3MTAwMDAwMDAwMCFERUwhRFhC",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "3h 55m",
+                    "arrivalTime": "10:10",
+                    "departureTime": "07:45",
+                    "arrivalDateDifference": 0,
+                    "carrierString": "SG 11",
+                    "departureDateString": "Mon, 24 Nov",
+                    "arrivalDateString": "Mon, 24 Nov"
+                  }
+                ],
+                "stopInfo": {},
+                "flightDuration": "3h 55m",
+                "arrivalTime": "10:10",
+                "arrivalDateDifference": 0,
+                "departureTime": "07:45",
+                "carrierString": "SG 11",
+                "departureDateString": "Mon, 24 Nov",
+                "arrivalDateString": "Mon, 24 Nov"
+              }
+            ],
+            "notForGeneralUser": false,
+            "carrierString": "SG 11",
+            "departureTime": "07:45",
+            "arrivalDateDifference": 0,
+            "arrivalTime": "10:10",
+            "flightDuration": "3h 55m",
+            "departureDateString": "Mon, 24 Nov",
+            "arrivalDateString": "Mon, 24 Nov",
+            "isInternational": true
+          },
+          {
+            "flightType": 1,
+            "stops": 0,
+            "designator": {
+              "destination": "DXB",
+              "origin": "DEL",
+              "arrival": "2025-11-24T22:05:00",
+              "departure": "2025-11-24T19:20:00",
+              "originFullName": "Delhi",
+              "destinationFullName": "Dubai"
+            },
+            "fares": {
+              "MH5MfiB_U0d_TFNBVn41MjExfn4wfjk0fn5YITA6MjIxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExMTQ-": {
+                "fareAvailabilityKey": "MH5MfiB_U0d_TFNBVn41MjExfn4wfjk0fn5YITA6MjIxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExMTQ-",
+                "fareCode": "LSAV",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "L"
+              },
+              "MH5MfiB_U0d_TFNNRn41MjI3fn4wfjkzfn5YITA6MjMxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExNjQ-": {
+                "fareAvailabilityKey": "MH5MfiB_U0d_TFNNRn41MjI3fn4wfjkzfn5YITA6MjMxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExNjQ-",
+                "fareCode": "LSMF",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "L"
+              },
+              "MH5MfiB_U0d_TFNNWH41MjE3fn4wfjExNn5_WCEwOjI0OTUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxMjU0": {
+                "fareAvailabilityKey": "MH5MfiB_U0d_TFNNWH41MjE3fn4wfjExNn5_WCEwOjI0OTUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxMjU0",
+                "fareCode": "LSMX",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "L"
+              },
+              "MH5MfiB_U0d_TE1YQ341MjE3fn4wfjEwM35_WCEwOjI4NjEzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxNDM2": {
+                "fareAvailabilityKey": "MH5MfiB_U0d_TE1YQ341MjE3fn4wfjEwM35_WCEwOjI4NjEzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxNDM2",
+                "fareCode": "LMXC",
+                "availableCount": 1,
+                "isSumOfSector": false,
+                "classOfService": "L"
+              }
+            },
+            "journeyKey": "U0d_ICAgNX4gfn5ERUx_MTEvMjQvMjAyNSAxOToyMH5EWEJ_MTEvMjQvMjAyNSAyMjowNX5_",
+            "segments": [
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "DXB",
+                  "origin": "DEL",
+                  "arrival": "2025-11-24T22:05:00",
+                  "departure": "2025-11-24T19:20:00",
+                  "originFullName": "Delhi",
+                  "destinationFullName": "Dubai"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_ICAgNX4gfn5ERUx_MTEvMjQvMjAyNSAxOToyMH5EWEJ_MTEvMjQvMjAyNSAyMjowNX5_",
+                "identifier": {
+                  "identifier": "5",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": true,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk2MDg4MDAwMDAwMDAwIVNHITUhICFERUwhRFhCITc1NTkwMDY2Ng--",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-24T19:20:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-24T22:05:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "DXB",
+                      "origin": "DEL",
+                      "arrival": "2025-11-24T22:05:00",
+                      "departure": "2025-11-24T19:20:00",
+                      "originFullName": "Delhi",
+                      "destinationFullName": "Dubai"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-24T13:50:00Z",
+                      "arrivalTimeUtc": "2025-11-24T18:05:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 240,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-3",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "73H",
+                      "equipmentTypeSuffix": "A01",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 189,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-24T22:05:00",
+                      "departureTime": "2025-11-24T19:20:00",
+                      "prbcCode": "737A01I",
+                      "scheduleServiceType": "J",
+                      "sold": 185,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 10,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chICAgNSEgITYzODk5NjA4ODAwMDAwMDAwMCFERUwhRFhC",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "4h 15m",
+                    "arrivalTime": "22:05",
+                    "departureTime": "19:20",
+                    "arrivalDateDifference": 0,
+                    "carrierString": "SG 5",
+                    "departureDateString": "Mon, 24 Nov",
+                    "arrivalDateString": "Mon, 24 Nov"
+                  }
+                ],
+                "stopInfo": {},
+                "flightDuration": "4h 15m",
+                "arrivalTime": "22:05",
+                "arrivalDateDifference": 0,
+                "departureTime": "19:20",
+                "carrierString": "SG 5",
+                "departureDateString": "Mon, 24 Nov",
+                "arrivalDateString": "Mon, 24 Nov"
+              }
+            ],
+            "notForGeneralUser": false,
+            "carrierString": "SG 5",
+            "departureTime": "19:20",
+            "arrivalDateDifference": 0,
+            "arrivalTime": "22:05",
+            "flightDuration": "4h 15m",
+            "departureDateString": "Mon, 24 Nov",
+            "arrivalDateString": "Mon, 24 Nov",
+            "isInternational": true
+          },
+          {
+            "flightType": 4,
+            "stops": 1,
+            "designator": {
+              "destination": "DXB",
+              "origin": "DEL",
+              "arrival": "2025-11-25T03:55:00",
+              "departure": "2025-11-24T15:40:00",
+              "originFullName": "Delhi",
+              "destinationFullName": "Dubai"
+            },
+            "fares": {
+              "Mn5Gfn5TR35GU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTQ2MDoxODgwMA--": {
+                "fareAvailabilityKey": "Mn5Gfn5TR35GU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTQ2MDoxODgwMA--",
+                "fareCode": "FSAV",
+                "availableCount": 1,
+                "isSumOfSector": true,
+                "classOfService": "F"
+              }
+            },
+            "journeyKey": "U0d_IDY2NH4gfn5ERUx_MTEvMjQvMjAyNSAxNTo0MH5CT01_MTEvMjQvMjAyNSAxNzo1MH5_XlNHfiAgNTl_IH5_Qk9NfjExLzI1LzIwMjUgMDI6MDB_RFhCfjExLzI1LzIwMjUgMDM6NTV_fg--",
+            "segments": [
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "BOM",
+                  "origin": "DEL",
+                  "arrival": "2025-11-24T17:50:00",
+                  "departure": "2025-11-24T15:40:00",
+                  "originFullName": "Delhi",
+                  "destinationFullName": "Mumbai"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_IDY2NH4gfn5ERUx_MTEvMjQvMjAyNSAxNTo0MH5CT01_MTEvMjQvMjAyNSAxNzo1MH5_",
+                "identifier": {
+                  "identifier": "664",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": false,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk1OTU2MDAwMDAwMDAwIVNHITY2NCEgIURFTCFCT00hMTA3MDkwMDI4NA--",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-24T15:40:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-24T17:50:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "BOM",
+                      "origin": "DEL",
+                      "arrival": "2025-11-24T17:50:00",
+                      "departure": "2025-11-24T15:40:00",
+                      "originFullName": "Delhi",
+                      "destinationFullName": "Mumbai"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-24T10:10:00Z",
+                      "arrivalTimeUtc": "2025-11-24T12:20:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 330,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-1D",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "73H",
+                      "equipmentTypeSuffix": "A01",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 193,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-24T17:50:00",
+                      "departureTime": "2025-11-24T15:40:00",
+                      "prbcCode": "737A01",
+                      "scheduleServiceType": "J",
+                      "sold": 179,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 6,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 4,
+                        "unitSold": 4
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 8,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 2,
+                        "unitSold": 2
+                      },
+                      {
+                        "available": 8,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 2,
+                        "unitSold": 2
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chIDY2NCEgITYzODk5NTk1NjAwMDAwMDAwMCFERUwhQk9N",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "2h 10m",
+                    "arrivalTime": "17:50",
+                    "departureTime": "15:40",
+                    "arrivalDateDifference": 0,
+                    "carrierString": "SG 664",
+                    "departureDateString": "Mon, 24 Nov",
+                    "arrivalDateString": "Mon, 24 Nov"
+                  }
+                ],
+                "stopInfo": {
+                  "station": "BOM",
+                  "stationFullName": "Mumbai",
+                  "startTime": "17:50",
+                  "startDateTimeString": "Mon, 24 Nov",
+                  "waitingTime": "8h 10m",
+                  "endTime": "02:00",
+                  "endDateTimeString": "Tue, 25 Nov"
+                },
+                "flightDuration": "2h 10m",
+                "arrivalTime": "17:50",
+                "arrivalDateDifference": 0,
+                "departureTime": "15:40",
+                "carrierString": "SG 664",
+                "departureDateString": "Mon, 24 Nov",
+                "arrivalDateString": "Mon, 24 Nov"
+              },
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "DXB",
+                  "origin": "BOM",
+                  "arrival": "2025-11-25T03:55:00",
+                  "departure": "2025-11-25T02:00:00",
+                  "originFullName": "Mumbai",
+                  "destinationFullName": "Dubai"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_ICA1OX4gfn5CT01_MTEvMjUvMjAyNSAwMjowMH5EWEJ_MTEvMjUvMjAyNSAwMzo1NX5_",
+                "identifier": {
+                  "identifier": "59",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": true,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk2MzI4MDAwMDAwMDAwIVNHITU5ISAhQk9NIURYQiE3NTU5MDMzOTg-",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-25T02:00:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-25T03:55:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "DXB",
+                      "origin": "BOM",
+                      "arrival": "2025-11-25T03:55:00",
+                      "departure": "2025-11-25T02:00:00",
+                      "originFullName": "Mumbai",
+                      "destinationFullName": "Dubai"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-24T20:30:00Z",
+                      "arrivalTimeUtc": "2025-11-24T23:55:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 240,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-2",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "7M8",
+                      "equipmentTypeSuffix": "YDA",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 189,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-25T03:55:00",
+                      "departureTime": "2025-11-25T02:00:00",
+                      "prbcCode": "737802I",
+                      "scheduleServiceType": "J",
+                      "sold": 164,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 10,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chICA1OSEgITYzODk5NjMyODAwMDAwMDAwMCFCT00hRFhC",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "3h 25m",
+                    "arrivalTime": "03:55",
+                    "departureTime": "02:00",
+                    "arrivalDateDifference": 0,
+                    "carrierString": "SG 59",
+                    "departureDateString": "Tue, 25 Nov",
+                    "arrivalDateString": "Tue, 25 Nov"
+                  }
+                ],
+                "stopInfo": {},
+                "flightDuration": "3h 25m",
+                "arrivalTime": "03:55",
+                "arrivalDateDifference": 0,
+                "departureTime": "02:00",
+                "carrierString": "SG 59",
+                "departureDateString": "Tue, 25 Nov",
+                "arrivalDateString": "Tue, 25 Nov"
+              }
+            ],
+            "notForGeneralUser": false,
+            "carrierString": "SG 664, SG 59",
+            "departureTime": "15:40",
+            "arrivalDateDifference": 1,
+            "arrivalTime": "03:55",
+            "flightDuration": "13h 45m",
+            "departureDateString": "Mon, 24 Nov",
+            "arrivalDateString": "Tue, 25 Nov",
+            "isInternational": true
+          },
+          {
+            "flightType": 4,
+            "stops": 1,
+            "designator": {
+              "destination": "DXB",
+              "origin": "DEL",
+              "arrival": "2025-11-25T03:55:00",
+              "departure": "2025-11-24T20:30:00",
+              "originFullName": "Delhi",
+              "destinationFullName": "Dubai"
+            },
+            "fares": {
+              "Mn5Ifn5TR35IU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTc2MDoxOTQwMA--": {
+                "fareAvailabilityKey": "Mn5Ifn5TR35IU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTc2MDoxOTQwMA--",
+                "fareCode": "HSAV",
+                "availableCount": 1,
+                "isSumOfSector": true,
+                "classOfService": "H"
+              }
+            },
+            "journeyKey": "U0d_IDEwNX4gfn5ERUx_MTEvMjQvMjAyNSAyMDozMH5CT01_MTEvMjQvMjAyNSAyMjo1MH5_XlNHfiAgNTl_IH5_Qk9NfjExLzI1LzIwMjUgMDI6MDB_RFhCfjExLzI1LzIwMjUgMDM6NTV_fg--",
+            "segments": [
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "BOM",
+                  "origin": "DEL",
+                  "arrival": "2025-11-24T22:50:00",
+                  "departure": "2025-11-24T20:30:00",
+                  "originFullName": "Delhi",
+                  "destinationFullName": "Mumbai"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_IDEwNX4gfn5ERUx_MTEvMjQvMjAyNSAyMDozMH5CT01_MTEvMjQvMjAyNSAyMjo1MH5_",
+                "identifier": {
+                  "identifier": "105",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": false,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk2MTMwMDAwMDAwMDAwIVNHITEwNSEgIURFTCFCT00hMTA3MTkwMDAzNA--",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-24T20:30:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-24T22:50:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "BOM",
+                      "origin": "DEL",
+                      "arrival": "2025-11-24T22:50:00",
+                      "departure": "2025-11-24T20:30:00",
+                      "originFullName": "Delhi",
+                      "destinationFullName": "Mumbai"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-24T15:00:00Z",
+                      "arrivalTimeUtc": "2025-11-24T17:20:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 330,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-1D",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "73H",
+                      "equipmentTypeSuffix": "F4A",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 193,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-24T22:50:00",
+                      "departureTime": "2025-11-24T20:30:00",
+                      "prbcCode": "73HF4A",
+                      "scheduleServiceType": "J",
+                      "sold": 171,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 8,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 2,
+                        "unitSold": 2
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 8,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 2,
+                        "unitSold": 2
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 6,
+                        "unitSold": 6
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chIDEwNSEgITYzODk5NjEzMDAwMDAwMDAwMCFERUwhQk9N",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "2h 20m",
+                    "arrivalTime": "22:50",
+                    "departureTime": "20:30",
+                    "arrivalDateDifference": 0,
+                    "carrierString": "SG 105",
+                    "departureDateString": "Mon, 24 Nov",
+                    "arrivalDateString": "Mon, 24 Nov"
+                  }
+                ],
+                "stopInfo": {
+                  "station": "BOM",
+                  "stationFullName": "Mumbai",
+                  "startTime": "22:50",
+                  "startDateTimeString": "Mon, 24 Nov",
+                  "waitingTime": "3h 10m",
+                  "endTime": "02:00",
+                  "endDateTimeString": "Tue, 25 Nov"
+                },
+                "flightDuration": "2h 20m",
+                "arrivalTime": "22:50",
+                "arrivalDateDifference": 0,
+                "departureTime": "20:30",
+                "carrierString": "SG 105",
+                "departureDateString": "Mon, 24 Nov",
+                "arrivalDateString": "Mon, 24 Nov"
+              },
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "DXB",
+                  "origin": "BOM",
+                  "arrival": "2025-11-25T03:55:00",
+                  "departure": "2025-11-25T02:00:00",
+                  "originFullName": "Mumbai",
+                  "destinationFullName": "Dubai"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_ICA1OX4gfn5CT01_MTEvMjUvMjAyNSAwMjowMH5EWEJ_MTEvMjUvMjAyNSAwMzo1NX5_",
+                "identifier": {
+                  "identifier": "59",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": true,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk2MzI4MDAwMDAwMDAwIVNHITU5ISAhQk9NIURYQiE3NTU5MDMzOTg-",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-25T02:00:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-25T03:55:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "DXB",
+                      "origin": "BOM",
+                      "arrival": "2025-11-25T03:55:00",
+                      "departure": "2025-11-25T02:00:00",
+                      "originFullName": "Mumbai",
+                      "destinationFullName": "Dubai"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-24T20:30:00Z",
+                      "arrivalTimeUtc": "2025-11-24T23:55:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 240,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-2",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "7M8",
+                      "equipmentTypeSuffix": "YDA",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 189,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-25T03:55:00",
+                      "departureTime": "2025-11-25T02:00:00",
+                      "prbcCode": "737802I",
+                      "scheduleServiceType": "J",
+                      "sold": 164,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 10,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chICA1OSEgITYzODk5NjMyODAwMDAwMDAwMCFCT00hRFhC",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "3h 25m",
+                    "arrivalTime": "03:55",
+                    "departureTime": "02:00",
+                    "arrivalDateDifference": 0,
+                    "carrierString": "SG 59",
+                    "departureDateString": "Tue, 25 Nov",
+                    "arrivalDateString": "Tue, 25 Nov"
+                  }
+                ],
+                "stopInfo": {},
+                "flightDuration": "3h 25m",
+                "arrivalTime": "03:55",
+                "arrivalDateDifference": 0,
+                "departureTime": "02:00",
+                "carrierString": "SG 59",
+                "departureDateString": "Tue, 25 Nov",
+                "arrivalDateString": "Tue, 25 Nov"
+              }
+            ],
+            "notForGeneralUser": false,
+            "carrierString": "SG 105, SG 59",
+            "departureTime": "20:30",
+            "arrivalDateDifference": 1,
+            "arrivalTime": "03:55",
+            "flightDuration": "8h 55m",
+            "departureDateString": "Mon, 24 Nov",
+            "arrivalDateString": "Tue, 25 Nov",
+            "isInternational": true
+          },
+          {
+            "flightType": 4,
+            "stops": 1,
+            "designator": {
+              "destination": "DXB",
+              "origin": "DEL",
+              "arrival": "2025-11-25T18:25:00",
+              "departure": "2025-11-24T22:45:00",
+              "originFullName": "Delhi",
+              "destinationFullName": "Dubai"
+            },
+            "fares": {
+              "Mn5Ofn5TR35OU0FWfjU1MTF_fjB_MzE0fn5YXjF_Qn5_U0d_QlNBVn41MjExfn4wfjEwNn5_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6MTEyODA6MjI0NTA-": {
+                "fareAvailabilityKey": "Mn5Ofn5TR35OU0FWfjU1MTF_fjB_MzE0fn5YXjF_Qn5_U0d_QlNBVn41MjExfn4wfjEwNn5_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6MTEyODA6MjI0NTA-",
+                "fareCode": "NSAV",
+                "availableCount": 1,
+                "isSumOfSector": true,
+                "classOfService": "N"
+              }
+            },
+            "journeyKey": "U0d_ODE5M34gfn5ERUx_MTEvMjQvMjAyNSAyMjo0NX5BTUR_MTEvMjUvMjAyNSAwMDozMH5_XlNHfiAgMTV_IH5_QU1EfjExLzI1LzIwMjUgMTY6MjV_RFhCfjExLzI1LzIwMjUgMTg6MjV_fg--",
+            "segments": [
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "AMD",
+                  "origin": "DEL",
+                  "arrival": "2025-11-25T00:30:00",
+                  "departure": "2025-11-24T22:45:00",
+                  "originFullName": "Delhi",
+                  "destinationFullName": "Ahmedabad"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_ODE5M34gfn5ERUx_MTEvMjQvMjAyNSAyMjo0NX5BTUR_MTEvMjUvMjAyNSAwMDozMH5_",
+                "identifier": {
+                  "identifier": "8193",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": false,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk2MjExMDAwMDAwMDAwIVNHITgxOTMhICFERUwhQU1EITEwNjM5MDI0Mzg-",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": "2025-11-25T01:30:00",
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 4,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 4,
+                      "departureTimes": {
+                        "scheduled": "2025-11-24T22:45:00",
+                        "estimated": "2025-11-24T23:45:00"
+                      },
+                      "standardArrivalTime": "2025-11-25T00:30:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "AMD",
+                      "origin": "DEL",
+                      "arrival": "2025-11-25T00:30:00",
+                      "departure": "2025-11-24T22:45:00",
+                      "originFullName": "Delhi",
+                      "destinationFullName": "Ahmedabad"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-24T17:15:00Z",
+                      "arrivalTimeUtc": "2025-11-24T19:00:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-2",
+                      "arrivalTimeVariant": 330,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-3",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "73H",
+                      "equipmentTypeSuffix": "QSA",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 193,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-25T00:30:00",
+                      "departureTime": "2025-11-24T22:45:00",
+                      "prbcCode": "D73HQSA",
+                      "scheduleServiceType": "J",
+                      "sold": 181,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 7,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 3,
+                        "unitSold": 3
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 6,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 4,
+                        "unitSold": 4
+                      },
+                      {
+                        "available": 8,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 2,
+                        "unitSold": 2
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chODE5MyEgITYzODk5NjIxMTAwMDAwMDAwMCFERUwhQU1E",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "1h 45m",
+                    "arrivalTime": "00:30",
+                    "departureTime": "22:45",
+                    "arrivalDateDifference": 1,
+                    "carrierString": "SG 8193",
+                    "departureDateString": "Mon, 24 Nov",
+                    "arrivalDateString": "Tue, 25 Nov"
+                  }
+                ],
+                "stopInfo": {
+                  "station": "AMD",
+                  "stationFullName": "Ahmedabad",
+                  "startTime": "00:30",
+                  "startDateTimeString": "Tue, 25 Nov",
+                  "waitingTime": "15h 55m",
+                  "endTime": "16:25",
+                  "endDateTimeString": "Tue, 25 Nov"
+                },
+                "flightDuration": "1h 45m",
+                "arrivalTime": "00:30",
+                "arrivalDateDifference": 1,
+                "departureTime": "22:45",
+                "carrierString": "SG 8193",
+                "departureDateString": "Mon, 24 Nov",
+                "arrivalDateString": "Tue, 25 Nov"
+              },
+              {
+                "isBlocked": false,
+                "isHosted": true,
+                "isChangeOfGauge": false,
+                "designator": {
+                  "destination": "DXB",
+                  "origin": "AMD",
+                  "arrival": "2025-11-25T18:25:00",
+                  "departure": "2025-11-25T16:25:00",
+                  "originFullName": "Ahmedabad",
+                  "destinationFullName": "Dubai"
+                },
+                "isSeatmapViewable": true,
+                "segmentKey": "U0d_ICAxNX4gfn5BTUR_MTEvMjUvMjAyNSAxNjoyNX5EWEJ_MTEvMjUvMjAyNSAxODoyNX5_",
+                "identifier": {
+                  "identifier": "15",
+                  "carrierCode": "SG",
+                  "opSuffix": null
+                },
+                "cabinOfService": null,
+                "externalIdentifier": null,
+                "changeReasonCode": 0,
+                "segmentType": 0,
+                "international": true,
+                "legs": [
+                  {
+                    "legKey": "NjM4OTk2ODQ3MDAwMDAwMDAwIVNHITE1ISAhQU1EIURYQiE3NTU5MDE2NTM-",
+                    "operationsInfo": {
+                      "arrivalGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "estimatedArrivalTime": null,
+                      "departureGate": {
+                        "estimatedGate": null,
+                        "actualGate": null
+                      },
+                      "actualOffBlockTime": null,
+                      "actualOnBlockTime": null,
+                      "actualTouchDownTime": null,
+                      "airborneTime": null,
+                      "arrivalNote": null,
+                      "arrivalStatus": 0,
+                      "baggageClaim": null,
+                      "departureNote": null,
+                      "departureStatus": 0,
+                      "departureTimes": {
+                        "scheduled": "2025-11-25T16:25:00",
+                        "estimated": null
+                      },
+                      "standardArrivalTime": "2025-11-25T18:25:00",
+                      "tailNumber": null
+                    },
+                    "designator": {
+                      "destination": "DXB",
+                      "origin": "AMD",
+                      "arrival": "2025-11-25T18:25:00",
+                      "departure": "2025-11-25T16:25:00",
+                      "originFullName": "Ahmedabad",
+                      "destinationFullName": "Dubai"
+                    },
+                    "legInfo": {
+                      "departureTimeUtc": "2025-11-25T10:55:00Z",
+                      "arrivalTimeUtc": "2025-11-25T14:25:00Z",
+                      "adjustedCapacity": 189,
+                      "arrivalTerminal": "T-1",
+                      "arrivalTimeVariant": 240,
+                      "backMoveDays": 0,
+                      "capacity": 189,
+                      "changeOfDirection": false,
+                      "codeShareIndicator": 0,
+                      "departureTerminal": "T-2",
+                      "departureTimeVariant": 330,
+                      "equipmentType": "73H",
+                      "equipmentTypeSuffix": "A01",
+                      "eTicket": true,
+                      "irop": false,
+                      "lid": 189,
+                      "marketingCode": null,
+                      "marketingOverride": false,
+                      "onTime": null,
+                      "operatedByText": null,
+                      "operatingCarrier": null,
+                      "operatingFlightNumber": null,
+                      "operatingOpSuffix": null,
+                      "outMoveDays": 0,
+                      "arrivalTime": "2025-11-25T18:25:00",
+                      "departureTime": "2025-11-25T16:25:00",
+                      "prbcCode": "737A01I",
+                      "scheduleServiceType": "J",
+                      "sold": 157,
+                      "status": 0,
+                      "subjectToGovtApproval": false
+                    },
+                    "nests": [],
+                    "ssrs": [
+                      {
+                        "available": 10,
+                        "ssrNestCode": "DFNS",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "HCPF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "SNST",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "STUD",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 4,
+                        "ssrNestCode": "UNMR",
+                        "lid": 4,
+                        "sold": 0,
+                        "unitSold": 0
+                      },
+                      {
+                        "available": 10,
+                        "ssrNestCode": "WMSF",
+                        "lid": 10,
+                        "sold": 0,
+                        "unitSold": 0
+                      }
+                    ],
+                    "seatmapReference": "U0chICAxNSEgITYzODk5Njg0NzAwMDAwMDAwMCFBTUQhRFhC",
+                    "flightReference": null,
+                    "viaInfo": {},
+                    "flightDuration": "3h 30m",
+                    "arrivalTime": "18:25",
+                    "departureTime": "16:25",
+                    "arrivalDateDifference": 0,
+                    "carrierString": "SG 15",
+                    "departureDateString": "Tue, 25 Nov",
+                    "arrivalDateString": "Tue, 25 Nov"
+                  }
+                ],
+                "stopInfo": {},
+                "flightDuration": "3h 30m",
+                "arrivalTime": "18:25",
+                "arrivalDateDifference": 0,
+                "departureTime": "16:25",
+                "carrierString": "SG 15",
+                "departureDateString": "Tue, 25 Nov",
+                "arrivalDateString": "Tue, 25 Nov"
+              }
+            ],
+            "notForGeneralUser": false,
+            "carrierString": "SG 8193, SG 15",
+            "departureTime": "22:45",
+            "arrivalDateDifference": 1,
+            "arrivalTime": "18:25",
+            "flightDuration": "21h 10m",
+            "departureDateString": "Mon, 24 Nov",
+            "arrivalDateString": "Tue, 25 Nov",
+            "isInternational": true
+          }
+        ],
+        "originFullName": "Delhi",
+        "departureDateStringWithYear": "Mon, 24 Nov 2025"
+      }
+    ],
+    "faresAvailable": {
+      "MH5BfiB_U0d_QVNBVn41MjExfn4wfjExNn5_WCEwOjE1NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo3ODg-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5BfiB_U0d_QVNBVn41MjExfn4wfjExNn5_WCEwOjE1NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo3ODg-",
+        "fareCode": "ASAV",
+        "isSumOfSector": false,
+        "classOfService": "A",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "A",
+        "fareSequence": 116,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5211",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 18653,
+            "revenueFare": 15650,
+            "publishedFare": 15650,
+            "loyaltyPoints": 0,
+            "discountedFare": 15650,
+            "serviceCharges": [
+              {
+                "amount": 15650,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 15650,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 788,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 788,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5BfiB_U0d_QVNNRn41MjI3fn4wfjExMH5_WCEwOjE2NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo4Mzg-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5BfiB_U0d_QVNNRn41MjI3fn4wfjExMH5_WCEwOjE2NjUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo4Mzg-",
+        "fareCode": "ASMF",
+        "isSumOfSector": false,
+        "classOfService": "A",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "A",
+        "fareSequence": 110,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "SF",
+        "ruleNumber": "5227",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 19703,
+            "revenueFare": 16650,
+            "publishedFare": 16650,
+            "loyaltyPoints": 0,
+            "discountedFare": 16650,
+            "serviceCharges": [
+              {
+                "amount": 16650,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 16650,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 838,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 838,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5BfiB_U0d_QVNNWH41MjE3fn4wfjEzOH5_WCEwOjE4NDUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5Mjg-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5BfiB_U0d_QVNNWH41MjE3fn4wfjEzOH5_WCEwOjE4NDUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5Mjg-",
+        "fareCode": "ASMX",
+        "isSumOfSector": false,
+        "classOfService": "A",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "A",
+        "fareSequence": 138,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "SC",
+        "ruleNumber": "5217",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 21596,
+            "revenueFare": 18453,
+            "publishedFare": 18453,
+            "loyaltyPoints": 0,
+            "discountedFare": 18453,
+            "serviceCharges": [
+              {
+                "amount": 18453,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 18453,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 928,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 928,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5BfiB_U0d_QU1YQ341MjE3fn4wfjExNH5_WCEwOjE5NzUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5OTQ-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5BfiB_U0d_QU1YQ341MjE3fn4wfjExNH5_WCEwOjE5NzUwNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NTo5OTQ-",
+        "fareCode": "AMXC",
+        "isSumOfSector": false,
+        "classOfService": "A",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "A",
+        "fareSequence": 114,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "MC",
+        "ruleNumber": "5217",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 22959,
+            "revenueFare": 19750,
+            "publishedFare": 19750,
+            "loyaltyPoints": 0,
+            "discountedFare": 19750,
+            "serviceCharges": [
+              {
+                "amount": 19750,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 19750,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 994,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 994,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "Mn5Gfn5TR35GU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTQ2MDoxODgwMA--": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "Mn5Gfn5TR35GU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTQ2MDoxODgwMA--",
+        "fareCode": "FSAV",
+        "isSumOfSector": true,
+        "classOfService": "F",
+        "classType": null,
+        "fareApplicationType": 2,
+        "fareClassOfService": "F",
+        "fareSequence": 298,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5511",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 21961,
+            "revenueFare": 18800,
+            "publishedFare": 18800,
+            "loyaltyPoints": 0,
+            "discountedFare": 15100,
+            "serviceCharges": [
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 946,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 946,
+                "ticketCode": null
+              },
+              {
+                "amount": 18800,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 18800,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "Mn5Ifn5TR35IU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTc2MDoxOTQwMA--": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "Mn5Ifn5TR35IU0FWfjU1MTF_fjB_Mjk4fn5YXjF_Vn5_U0d_VlNBVn41MjExfn4wfjExM35_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6OTc2MDoxOTQwMA--",
+        "fareCode": "HSAV",
+        "isSumOfSector": true,
+        "classOfService": "H",
+        "classType": null,
+        "fareApplicationType": 2,
+        "fareClassOfService": "H",
+        "fareSequence": 298,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5511",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 22591,
+            "revenueFare": 19400,
+            "publishedFare": 19400,
+            "loyaltyPoints": 0,
+            "discountedFare": 16300,
+            "serviceCharges": [
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 976,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 976,
+                "ticketCode": null
+              },
+              {
+                "amount": 19400,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 19400,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "Mn5Mfn5TR35MU0FWfjU1MTF_fjB_Mjg0fn5YXjF_Qn5_U0d_QlNBVn41MjExfn4wfjkyfn4hNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxMDU4MDoyMTAyNg--": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "Mn5Mfn5TR35MU0FWfjU1MTF_fjB_Mjg0fn5YXjF_Qn5_U0d_QlNBVn41MjExfn4wfjkyfn4hNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxMDU4MDoyMTAyNg--",
+        "fareCode": "LSAV",
+        "isSumOfSector": true,
+        "classOfService": "L",
+        "classType": null,
+        "fareApplicationType": 2,
+        "fareClassOfService": "L",
+        "fareSequence": 284,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5511",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 24299,
+            "revenueFare": 21026,
+            "publishedFare": 21026,
+            "loyaltyPoints": 0,
+            "discountedFare": 20852,
+            "serviceCharges": [
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-PNQ",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-PNQ",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-PNQ",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-PNQ",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 1058,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1058,
+                "ticketCode": null
+              },
+              {
+                "amount": 21026,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 21026,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5MfiB_U0d_TFNBVn41MjExfn4wfjk0fn5YITA6MjIxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExMTQ-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5MfiB_U0d_TFNBVn41MjExfn4wfjk0fn5YITA6MjIxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExMTQ-",
+        "fareCode": "LSAV",
+        "isSumOfSector": false,
+        "classOfService": "L",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "L",
+        "fareSequence": 94,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5211",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 25479,
+            "revenueFare": 22150,
+            "publishedFare": 22150,
+            "loyaltyPoints": 0,
+            "discountedFare": 22150,
+            "serviceCharges": [
+              {
+                "amount": 22150,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 22150,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 1114,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1114,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5MfiB_U0d_TFNNRn41MjI3fn4wfjkzfn5YITA6MjMxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExNjQ-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5MfiB_U0d_TFNNRn41MjI3fn4wfjkzfn5YITA6MjMxNTA0OjEwNTQ6MTIyNTQ6NzY3NDoxMTg1OjExNjQ-",
+        "fareCode": "LSMF",
+        "isSumOfSector": false,
+        "classOfService": "L",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "L",
+        "fareSequence": 93,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "SF",
+        "ruleNumber": "5227",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 26529,
+            "revenueFare": 23150,
+            "publishedFare": 23150,
+            "loyaltyPoints": 0,
+            "discountedFare": 23150,
+            "serviceCharges": [
+              {
+                "amount": 23150,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 23150,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 1164,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1164,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5MfiB_U0d_TFNNWH41MjE3fn4wfjExNn5_WCEwOjI0OTUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxMjU0": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5MfiB_U0d_TFNNWH41MjE3fn4wfjExNn5_WCEwOjI0OTUzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxMjU0",
+        "fareCode": "LSMX",
+        "isSumOfSector": false,
+        "classOfService": "L",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "L",
+        "fareSequence": 116,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "SC",
+        "ruleNumber": "5217",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 28422,
+            "revenueFare": 24953,
+            "publishedFare": 24953,
+            "loyaltyPoints": 0,
+            "discountedFare": 24953,
+            "serviceCharges": [
+              {
+                "amount": 24953,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 24953,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 1254,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1254,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MH5MfiB_U0d_TE1YQ341MjE3fn4wfjEwM35_WCEwOjI4NjEzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxNDM2": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MH5MfiB_U0d_TE1YQ341MjE3fn4wfjEwM35_WCEwOjI4NjEzNDoxMDU0OjEyMjU0Ojc2NzQ6MTE4NToxNDM2",
+        "fareCode": "LMXC",
+        "isSumOfSector": false,
+        "classOfService": "L",
+        "classType": null,
+        "fareApplicationType": 0,
+        "fareClassOfService": "L",
+        "fareSequence": 103,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "MC",
+        "ruleNumber": "5217",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 32264,
+            "revenueFare": 28613,
+            "publishedFare": 28613,
+            "loyaltyPoints": 0,
+            "discountedFare": 28613,
+            "serviceCharges": [
+              {
+                "amount": 28613,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 28613,
+                "ticketCode": null
+              },
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-DXB",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 1436,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1436,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "Mn5Ofn5TR35OU0FWfjU1MTF_fjB_MzE0fn5YXjF_Qn5_U0d_QlNBVn41MjExfn4wfjEwNn5_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6MTEyODA6MjI0NTA-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "Mn5Ofn5TR35OU0FWfjU1MTF_fjB_MzE0fn5YXjF_Qn5_U0d_QlNBVn41MjExfn4wfjEwNn5_ITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6MTEyODA6MjI0NTA-",
+        "fareCode": "NSAV",
+        "isSumOfSector": true,
+        "classOfService": "N",
+        "classType": null,
+        "fareApplicationType": 2,
+        "fareClassOfService": "N",
+        "fareSequence": 314,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5511",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 25793,
+            "revenueFare": 22450,
+            "publishedFare": 22450,
+            "loyaltyPoints": 0,
+            "discountedFare": 20900,
+            "serviceCharges": [
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-AMD",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-AMD",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-AMD",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-AMD",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 1128,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1128,
+                "ticketCode": null
+              },
+              {
+                "amount": 22450,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 22450,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      },
+      "MX5Nfn5TR35NU0FWfjU1MTF_fjB_Mjk1fn5eMn5Wfn5TR35WU0FWfjUyMTF_fjB_MTEzfn5YITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6MTEzNDA6MjI1NTA-": {
+        "isGoverning": true,
+        "downgradeAvailable": false,
+        "fareAvailabilityKey": "MX5Nfn5TR35NU0FWfjU1MTF_fjB_Mjk1fn5eMn5Wfn5TR35WU0FWfjUyMTF_fjB_MTEzfn5YITQ6MTA1NDoxMjI1NDo3Njc0OjExODU6MTEzNDA6MjI1NTA-",
+        "fareCode": "VSAV",
+        "isSumOfSector": true,
+        "classOfService": "V",
+        "classType": null,
+        "fareApplicationType": 2,
+        "fareClassOfService": "V",
+        "fareSequence": 113,
+        "fareStatus": 0,
+        "inboundOutBound": 0,
+        "isAllotmentMarketFare": false,
+        "productClass": "RS",
+        "ruleNumber": "5211",
+        "ruleTariff": null,
+        "travelClassCode": null,
+        "passengerFares": [
+          {
+            "fareDiscountCode": null,
+            "passengerDiscountCode": null,
+            "passengerType": "ADT",
+            "fareAmount": 25899,
+            "revenueFare": 22550,
+            "publishedFare": 22550,
+            "loyaltyPoints": 0,
+            "discountedFare": 22500,
+            "serviceCharges": [
+              {
+                "amount": 105,
+                "code": "TRF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 105,
+                "ticketCode": "TRF"
+              },
+              {
+                "amount": 1225,
+                "code": "ASF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "USD",
+                "foreignAmount": 13.8,
+                "ticketCode": "ASF"
+              },
+              {
+                "amount": 767,
+                "code": "UDF",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 767,
+                "ticketCode": "UDF"
+              },
+              {
+                "amount": 118,
+                "code": "AAT",
+                "detail": "DEL-BOM",
+                "type": 4,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "AED",
+                "foreignAmount": 4.9,
+                "ticketCode": "AAT"
+              },
+              {
+                "amount": 1134,
+                "code": null,
+                "detail": "TaxSum",
+                "type": 5,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 1134,
+                "ticketCode": null
+              },
+              {
+                "amount": 22550,
+                "code": null,
+                "detail": null,
+                "type": 0,
+                "collectType": 0,
+                "currencyCode": "INR",
+                "foreignCurrencyCode": "INR",
+                "foreignAmount": 22550,
+                "ticketCode": null
+              }
+            ],
+            "multiplier": 1
+          }
+        ]
+      }
+    },
+    "currencyCode": "INR",
+    "includeTaxesAndFees": true,
+    "searchParams": {
+      "origin": {
+        "stationCode": "DEL",
+        "fullName": "Delhi",
+        "locationDetails": {
+          "countryCode": "IN"
+        },
+        "currency": "INR",
+        "originCurrency": "INR"
+      },
+      "destination": {
+        "stationCode": "DXB",
+        "fullName": "Dubai",
+        "locationDetails": {
+          "countryCode": "IN"
+        },
+        "currency": "AED"
+      },
+      "onWardDate": "2025-11-24T00:00:00.000Z",
+      "returnDate": "",
+      "pax": {
+        "adult": 1,
+        "child": 0,
+        "infant": 0,
+        "srCitizen": 0
+      },
+      "tripType": "1",
+      "redirectTo": "/",
+      "isChanged": false,
+      "onWardDateObject": "2025-11-24T00:00:00.000Z",
+      "returnDateObject": "",
+      "onWardDateFormattedString": "24 Nov 2025",
+      "returnDateFormattedString": "",
+      "onWardDateFormattedStringDDMM": "24 Nov",
+      "returnDateFormattedStringDDMM": "",
+      "returnDateFormattedStringDDMMYYYY": "",
+      "timeZoneCodes": {
+        "DEL": 330,
+        "DXB": 220
+      }
+    },
+    "stationsFullName": {
+      "AMD": "Ahmedabad",
+      "DEL": "Delhi",
+      "BOM": "Mumbai",
+      "DXB": "Dubai"
+    },
+    "stationCodeTimeZoneOffsets": {
+      "DEL": 330,
+      "DXB": 240,
+      "BOM": 330,
+      "AMD": 330
+    },
+    "airportNames": {
+      "AMD": "Sardar Vallabhbhai Patel International Airport",
+      "DEL": "Indira Gandhi International Airport",
+      "BOM": "Chhatrapati Shivaji Maharaj International Airport",
+      "DXB": "Dubai International Airport"
+    }
+  }
+}
